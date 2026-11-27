@@ -1,18 +1,18 @@
 {
-  "version": "0.1.15",
-  "released_at": "2026-10-29",
+  "version": "0.1.16",
+  "released_at": "2026-11-27",
   "minimum_version": "0.0.0",
   "notes": [
-    "🛡️ Đánh dấu bản quyền Content ID (CID): Thêm tính năng gắn cờ CID trực tiếp trên từng bộ phim, chi tiết phim và danh sách phim liên quan để nhận diện ngay các phim dính bản quyền.",
-    "🤝 Đồng bộ cộng đồng thời gian thực: Dữ liệu gắn cờ CID được đồng bộ tức thì lên hệ thống cho tất cả người dùng — cùng nhau đóng góp để mọi người không mất công test lại các phim đã dính bản quyền.",
-    "⚡ Bộ lọc trạng thái CID thông minh: Bổ sung bộ lọc 'Chưa dính CID' và 'Đã dính CID' giúp tìm kiếm và quản lý phim an toàn, tối ưu luồng upload.",
-    "🔄 Tối ưu đồng bộ đa tiến trình & Cache 0ms: Sửa triệt để hiện tượng nhãn CID lúc hiện lúc không, nạp dữ liệu tức thì ngay khi mở ứng dụng.",
-    "🎨 Tinh chỉnh giao diện tinh gọn: Bố trí hàng nút chức năng khoa học, biểu tượng tải xuống và huy hiệu CID trực quan, đẹp mắt."
+    "👥 Đánh dấu phim đã có người tải: Tự động đồng bộ từ hệ thống và hiển thị icon chỉ báo nhỏ gọn ngay dưới nút Copy Link trên poster & badge trong Chi tiết phim, giúp nhận biết nhanh những bộ phim đã từng được người dùng khác tải về.",
+    "🛡️ Đánh dấu bản quyền Content ID (CID): Hỗ trợ gắn/gỡ cờ CID trực tiếp trên từng bộ phim, chi tiết phim và danh sách phim liên quan, đồng bộ tức thì cho toàn bộ người dùng.",
+    "🔍 Bộ lọc thông minh mới: Bổ sung bộ lọc 'Trạng thái tải' (Đã có người tải / Chưa có người tải) cùng bộ lọc 'Bản quyền CID' giúp tìm kiếm và chọn phim an toàn, tránh trùng lặp.",
+    "🔄 Đồng bộ thời gian thực: Khi tải xong phim, ứng dụng tự động báo ngầm về server và cập nhật ngay sang các máy khác đang mở mà không cần tải lại ứng dụng.",
+    "🐛 Sửa một số lỗi nhỏ & tối ưu ổn định: Khắc phục lỗi hiển thị/lấy thiếu tập (chỉ hiện 5 tập miễn phí), tối ưu tốc độ tải thông tin chi tiết phim và tinh chỉnh giao diện mượt mà hơn."
   ],
   "asset": {
-    "name": "CineUp-Setup-0.1.15.exe",
-    "size": 203984934,
-    "sha256": "43b7788fc252c6b99966bf738fac6998bea92de426edee0bbf100750cc4e40c9",
-    "asset_id": 685904299
+    "name": "CineUp-Setup-0.1.16.exe",
+    "size": 203979041,
+    "sha256": "88c1a7fe08893bed7ff0ce23e6d4438c0f701ead38aa4e67456ccb464a1dcd62",
+    "asset_id": 799109732
   }
 }
