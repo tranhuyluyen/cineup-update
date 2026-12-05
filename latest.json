@@ -1,18 +1,17 @@
 {
-  "version": "0.1.18",
-  "released_at": "2026-11-29",
+  "version": "0.1.19",
+  "released_at": "2026-12-05",
   "minimum_version": "0.0.0",
   "notes": [
-    "🚀 Mở rộng hệ sinh thái đa nền tảng & Tăng tốc Xem trước (Turbo Preview) nhanh gấp 20x: Chính thức tích hợp thêm Mạn Kịch, Cà Chua, Thất Miêu và nâng cấp toàn diện luồng phát trực tiếp tức thì.",
-    "🎬 Bổ sung 3 nền tảng phim ngắn mới (Mạn Kịch, Cà Chua, Thất Miêu): Hỗ trợ duyệt kho phim độc lập, tìm kiếm trực tiếp, dán link chia sẻ, xem trước và tải trọn bộ tốc độ cao tương tự Hồng Quả.",
-    "⚡ Công nghệ Zero-Wait Turbo Preview (Nhanh gấp 20x): Tích hợp luồng giải mã trực tiếp (Progressive Stream & HLS), rút ngắn thời gian tải tập xem trước từ 25–45 giây xuống chỉ còn ~1–2 giây và hỗ trợ tua mượt mà.",
-    "🎯 Hệ thống bộ lọc thông minh & Chuẩn hóa khung hình 9:16 / 16:9: Đồng bộ 59 nhóm chủ đề đặc trưng theo từng nền tảng, tự động nhận diện chuẩn định dạng Dọc/Ngang và thời lượng thực tế.",
-    "🛠️ Nâng cấp đồng bộ Server & Tối ưu độ ổn định: Tự động cập nhật phim mới liên tục cho toàn bộ nền tảng, khắc phục triệt để lỗi gián đoạn luồng preview khi chuyển tập và tối ưu hiệu năng ứng dụng."
+    "🔍 Tìm kiếm Đa nền tảng hợp nhất (Unified Cross-Platform Search): Tra cứu đồng thời trên cả 4 nền tảng (Hồng Quả, Mạn Kịch, Cà Chua, Thất Miêu) chỉ trong 1 lần tìm kiếm, tự động ưu tiên đưa nền tảng đang chọn lên đầu danh sách.",
+    "✨ Gợi ý thông minh (Auto-Suggest) & Bộ lọc nhanh theo nền tảng: Gộp gợi ý từ toàn bộ nền tảng ngay khi gõ kèm huy hiệu nhận diện nguồn phim, bổ sung thanh chip lọc nhanh và nút 'Xem thêm' độc lập cho từng nền tảng.",
+    "⚡ Tối ưu hóa đột phá hiệu năng Server & Tốc độ tải Phim liên quan: Nâng cấp toàn diện chỉ mục tìm kiếm FTS5 và bộ nhớ đệm thông minh trên kho hơn 110.000 bộ phim, phản hồi tức thì chỉ trong vài mili-giây.",
+    "🖼️ Khắc phục triệt để lỗi hiển thị Poster & Ảnh bìa: Chuẩn hóa luồng tải ảnh bìa cho Mạn Kịch, danh sách Phim liên quan và lịch sử Quản lý tải xuống, đảm bảo hiển thị đầy đủ sắc nét."
   ],
   "asset": {
-    "name": "CineUp-Setup-0.1.18.exe",
-    "size": 204125788,
-    "sha256": "6e9795b5b5e4f562ae15441111bd81de1ed9e4263382e837f226490772a3f141",
-    "asset_id": 806682430
+    "name": "CineUp-Setup-0.1.19.exe",
+    "size": 204134897,
+    "sha256": "09b210c6bd33e4bd84595243aa3464e69014835fc9be5dc4c6d0a5e214523bc2",
+    "asset_id": 836757066
   }
 }
